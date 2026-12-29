@@ -63,6 +63,6 @@ A growth marketing case study documenting initiatives that contributed to increa
 
 ## 🤝 Let's Connect
 
-- LinkedIn: [Your LinkedIn URL]
+- LinkedIn: [https://www.linkedin.com/in/balajigunavelj/]
 - Portfolio: [Your Portfolio URL]
-- Substack: [Your Substack URL]
+- Substack: [https://substack.com/@balajigunavel]
